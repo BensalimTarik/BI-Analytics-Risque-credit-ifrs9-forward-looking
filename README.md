@@ -91,15 +91,20 @@ Le rapport Power BI est organisé en **5 vues analytiques** interactives :
 BI-Analytics-Risque-Credit-IFRS9-Forward-Looking/
 │
 ├── Dashboard-Preview/
-│   ├── 1 - Apercu niveau direction.jpg
-│   ├── 2 - Analyse du risque de credit.jpg
+│   ├── 1 - Aperçu niveau direction.jpg
+│   ├── 2 - Analyse du risque de crédit.jpg
 │   ├── 3 - Performance des modeles ECL IFRS 9.jpg
-│   ├── 4 - Perspectives et impact macroeconomique.jpg
-│   └── 5 - Tests de resistance du modele.jpg
+│   ├── 4 - Perspectives & impact macroéconomique.jpg
+│   └── 5 - Tests de resistance du modèle.jpg
 │
-│── Specifications-Overview/
-│   ├── 1 - Spec-FR.md
-│   ├── 2 - Spec-En.md
+├── Demonstration/
+│   └── Demo-Dashboard-IFRS9.md          # Démonstration vidéo interactive du dashboard Power BI
+│
+├── Pyspark/
+│   ├── 01_cleaning_loan_dataset.ipynb
+│   ├── 02_data_preparation_cleaning.ipynb
+│   ├── 03_macro_data_fred_ifrs9.ipynb
+│   └── 04_ifrs9_model_retail_logistic_regression.py
 │
 ├── SQL/
 │   ├── 01_data_import.sql
@@ -108,15 +113,15 @@ BI-Analytics-Risque-Credit-IFRS9-Forward-Looking/
 │   ├── 04_import_macro_data.sql
 │   └── 05_pd_model_retail_macro.sql
 │
-├── Notebooks-Python/
-│   ├── 01_cleaning_loan_dataset.ipynb
-│   ├── 02_data_preparation_cleaning.ipynb
-│   ├── 03_macro_data_fred_ifrs9.ipynb
-│   └── 04_ifrs9_model_retail_logistic_regression.py
+├── Specifications-Detaillees/
+│   └── Acces-Consultation-des-Livrables.md  # Accès sécurisé aux 10 livrables (BRD, Règles de gestion, Modèle...)
+│
+├── Specifications-Overview/
+│   ├── 1 - Spec-FR.md
+│   └── 2 - Spec-En.md
 │
 └── README.md
 ```
-
 ---
 
 **Projet :** Pilotage du Risque de Crédit IFRS 9 (Forward-Looking)  
